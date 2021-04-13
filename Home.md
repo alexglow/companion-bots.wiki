@@ -1,5 +1,5 @@
 ## Companion Bots
-Robots that I'd class as "companion bots" – designed with a personality, intended to bond with their owner.  
+Robots that I'd class as "companion bots" – designed with a personality, intended to bond with their owner and maybe help them.  
 Check out the Virtual Maker Faire [talk](https://www.youtube.com/watch?v=E38KNz2tBS8) from May 2020, featuring Alex, Odd Jayy, and Angela Sheehan!
 
 ### Alex Glow's bots (that is, mine)
