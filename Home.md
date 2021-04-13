@@ -8,7 +8,7 @@ I used this project as a conversation starter around AI and privacy. He was capa
 
 #### [Archimedes 2](https://www.hackster.io/glowascii/archimedes-2-robot-owl-familiar-2348ef) (April 2019)
 Archie 2 has a built-in Matrix Voice module. He was to be voice-controlled, providing an audio counterpart to Archie I.
-See the Upgrades section! I perfected the harness and attachment system (using GoPro as a template).
+See the Upgrades section! I perfected the harness and attachment system (using a modified shoulder brace and the GoPro attachment system).
 
 #### [F3NR1R](https://www.hackster.io/glowascii/f3nr1r-fennec-companion-ai-d71dca) (May 2020)
 F3N is named after my family's erstwhile dog, who was named after the [Norse mythical dog](https://en.wikipedia.org/wiki/Fenrir). He's modeled after a fennec fox; hence the huge ears!  
