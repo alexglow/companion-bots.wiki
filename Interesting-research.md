@@ -1,0 +1,2 @@
+## [Robot Social Engineering](https://www.straithe.com/publications/) (Straithe / Brittany Postnikoff)
+Exploiting the kinds of disinhibition people display around cute robots, which you can also see demonstrated with [Archimedes](https://www.hackster.io/glowascii/archimedes-the-ai-robot-owl-325ff5) and [BlabDroid](https://areben.com/project/blabdroid/).
