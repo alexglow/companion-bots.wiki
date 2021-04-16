@@ -42,9 +42,6 @@ Companion-like bots designed for commercial release.
 ## [Experimental/Art bots](https://github.com/alexglow/companion-bots/wiki/Experimental-&-art-bots)
 Bots designed to make a point or inquire into social phenomena, which shapes their design, like Needybot and BlabDroid.
 
-## [[Fictional companion bots]]
-Some interesting examples!
-
 ## [[Interesting research]]
 Research such as:
 * Robot social engineering, by Straithe
