@@ -1,4 +1,4 @@
-Robots designed for commercial release.
+Robots designed for commercial release. Intended to focus on those that are designed as emotionally bonded companions, or that attach to the body; this is to avoid an overly broad list that includes lots of toys or stuff like BigDog.
 
 #### [Pixie Belles](https://pixiebelles.wowwee.com)
 Pretty little spinning bots with furry tails. These have a magnetic base that goes under your clothes, and the bot sits on the outside and can spin. They're a close commercial analogue to most of the hobbyist companion bots I've seen.
