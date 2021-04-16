@@ -61,9 +61,4 @@ People really like to open up and let their guard down around an AI in a cute sh
 Exploiting the kinds of disinhibition that are also demonstrated with Archimedes and BlabDroid.
 
 ### [[Challenges and solutions]]
-
-#### Mounting
-
-**GoPro system:** Since Archie 2, Alex has been using the GoPro attachment system to mount her bots to things, including these parts:
-* [Shoulder mounting plate](https://www.tinkercad.com/things/anaXMQmkesJ-companion-bot-shoulder-gopro-mount): A base plate for attaching a companion robot to your shoulder! I sewed elastic straps to an athletic shoulder brace, and these straps sit in the deep grooves on the base and hold it securely in place. It's very comfortable.
-* [Servo bracket](https://www.tinkercad.com/things/lKn07sBJ4tU-archie2-gopro-servo-bracket): For a standard size servo, such as the Tower Pro MG996R. I used this as the base for Archie 2; you may even be able to get away without one of the GoPro screws, which I'll be adapting soon, but it might help for rock-solid stability.
+Challenges such as how to mount your robot, etc.
