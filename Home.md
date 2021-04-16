@@ -1,8 +1,8 @@
-## Companion Bots
+# Companion Bots
 Robots that I'd class as "companion bots" – designed with a personality, intended to connect emotionally with their owner and maybe assist them. I'm working on options for a more robust wiki, but for now, here's a starting database!  
 Check out the Virtual Maker Faire [talk](https://www.youtube.com/watch?v=E38KNz2tBS8) from May 2020, featuring Alex Glow, Odd Jayy, and Angela Sheehan!
 
-### My bots (Alex Glow)
+## My bots (Alex Glow)
 
 #### [Archimedes](https://www.hackster.io/glowascii/archimedes-the-ai-robot-owl-325ff5) (May 2018)
 Archimedes was my first companion bot / familiar. I built him for Maker Faire 2018, because we had a Google AIY Vision kit and I wanted to do something cool with it.  
@@ -22,7 +22,7 @@ F3N is named after my family's erstwhile dog, who was named after the [Norse myt
 I wanted to experiment with laser-cutting robot parts, instead of 3D printing, since that takes for-ev-errrrr. It worked out well! I included some recycling ethos: the first prototype was made out of cardboard. Then, I cut v2 out of 3mm thick felt, which works really nicely. Soft and holds its shape, but can be easily moved and springs back again. (This is mainly useful for the camera-holding part, which flaps up.) A cape is used to conceal his RasPi guts, while allowing ventilation. Useful reference points for:
 * Tech: Raspberry Pi + Intel Neural Compute Stick 2 + Teensy
 
-### Other folks' bots
+## Other folks' bots
 
 #### [ASI series](https://www.hackster.io/Odd_Jayy) (Odd Jayy)
 Jayy has made a ton of 'bots at this point, and his Asi series of wearable spider robots are an excellent frame of reference for:
@@ -36,7 +36,7 @@ Angela is building a beautiful 'bot that drapes around the shoulders like a fur 
 * Touch controls
 * Hand-sculpted features
 
-### [[Commercial bots]]
+## [[Commercial bots]]
 
 #### [Paro](https://www.verywellhealth.com/paro-the-therapeutic-robot-seal-1123855) (therapeutic seal)
 This article is really interesting. 
@@ -46,7 +46,7 @@ This article is really interesting.
 #### Furby
 Often hacked and repurposed, the quintessential commercial pet/companion bot, with its own fake language!
 
-### [[Experimental/Art bots]]
+## [[Experimental/Art bots]]
 Bots by people I don't really know, with directed goals for their interactions, designed to make a point or inquire into social phenomena.
 
 #### [Needybot](http://www.needybot.io/)
@@ -55,10 +55,10 @@ What if a robot needed your help? Turns out, people like helping it.
 #### [BlabDroid](https://areben.com/project/blabdroid/)
 People really like to open up and let their guard down around an AI in a cute shell. But where does that info go?
 
-### [[Interesting research]]
+## [[Interesting research]]
+Research such as:
+* Robot social engineering, by Straithe
 
-#### [Robot Social Engineering](https://www.straithe.com/publications/) (Straithe / Brittany Postnikoff)
-Exploiting the kinds of disinhibition that are also demonstrated with Archimedes and BlabDroid.
-
-### [[Challenges and solutions]]
-Challenges such as how to mount your robot, etc.
+## [[Challenges and solutions]]
+Things such as:
+* How to mount your robot
