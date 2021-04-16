@@ -36,7 +36,7 @@ Angela is building a beautiful 'bot that drapes around the shoulders like a fur 
 * Touch controls
 * Hand-sculpted features
 
-### Commercial bots
+### [[Commercial bots]]
 
 #### [Paro](https://www.verywellhealth.com/paro-the-therapeutic-robot-seal-1123855) (therapeutic seal)
 This article is really interesting. 
@@ -46,7 +46,7 @@ This article is really interesting.
 #### Furby
 Often hacked and repurposed, the quintessential commercial pet/companion bot, with its own fake language!
 
-### Experimental/Art bots
+### [[Experimental/Art bots]]
 Bots by people I don't really know, with directed goals for their interactions, designed to make a point or inquire into social phenomena.
 
 #### [Needybot](http://www.needybot.io/)
@@ -55,12 +55,12 @@ What if a robot needed your help? Turns out, people like helping it.
 #### [BlabDroid](https://areben.com/project/blabdroid/)
 People really like to open up and let their guard down around an AI in a cute shell. But where does that info go?
 
-### Interesting research
+### [[Interesting research]]
 
 #### [Robot Social Engineering](https://www.straithe.com/publications/) (Straithe / Brittany Postnikoff)
 Exploiting the kinds of disinhibition that are also demonstrated with Archimedes and BlabDroid.
 
-### Challenges and solutions
+### [[Challenges and solutions]]
 
 #### Mounting
 
