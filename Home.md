@@ -45,8 +45,11 @@ Angela is building a beautiful 'bot that drapes around the shoulders like a fur 
 * Wearing a robot like a wrap: the bot's body weight is counterbalanced by the battery pack at the other end!
 * Tech: Adafruit Feather M0
 
-## [[More DIY bots]]
+## More DIY bots
 I may not be in direct communication with these folks, but their bots are relevant to this community.
+
+#### [Chameo](https://www.hackster.io/aelinmayer/chameo-conversational-ai-6f1f52)
+A "conversational AI" styled as a chameleon. Designed to sit on your shoulder and perform sentiment analysis to "learn how you come across in your conversations." Interesting use of structural foam!
 
 ## [[Commercial bots]]
 Companion-like bots designed for commercial release. Obviously, these probably don't have much in terms of open-source content, but may still be useful as design inspiration. (Intended to focus on those that are designed as emotionally bonded companions, or that attach to the body; this is to avoid an overly broad list that includes lots of toys or stuff like BigDog.)
