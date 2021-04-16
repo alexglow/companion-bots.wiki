@@ -22,7 +22,7 @@ F3N is named after my family's erstwhile dog, who was named after the [Norse myt
 I wanted to experiment with laser-cutting robot parts, instead of 3D printing, since that takes for-ev-errrrr. It worked out well! I included some recycling ethos: the first prototype was made out of cardboard. Then, I cut v2 out of 3mm thick felt, which works really nicely. Soft and holds its shape, but can be easily moved and springs back again. (This is mainly useful for the camera-holding part, which flaps up.) A cape is used to conceal his RasPi guts, while allowing ventilation. Useful reference points for:
 * Tech: Raspberry Pi + Intel Neural Compute Stick 2 + Teensy
 
-### Others' bots
+### Other folks' bots
 
 #### [ASI series](https://www.hackster.io/Odd_Jayy) (Odd Jayy)
 Jayy has made a ton of 'bots at this point, and his Asi series of wearable spider robots are an excellent frame of reference for:
