@@ -40,7 +40,7 @@ Angela is building a beautiful 'bot that drapes around the shoulders like a fur 
 Companion-like bots designed for commercial release.
 
 ## [Experimental/Art bots](https://github.com/alexglow/companion-bots/wiki/Experimental-&-art-bots)
-Bots by people I don't really know, with directed goals for their interactions, designed to make a point or inquire into social phenomena, like Needybot and BlabDroid.
+Bots designed to make a point or inquire into social phenomena, which shapes their design, like Needybot and BlabDroid.
 
 ## [[Fictional companion bots]]
 Some interesting examples!
