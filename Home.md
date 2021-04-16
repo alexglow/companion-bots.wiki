@@ -38,22 +38,23 @@ Angela is building a beautiful 'bot that drapes around the shoulders like a fur 
 
 ## [[Commercial bots]]
 
-#### [Paro](https://www.verywellhealth.com/paro-the-therapeutic-robot-seal-1123855) (therapeutic seal)
-This article is really interesting. 
+#### [Pixie Belles](https://pixiebelles.wowwee.com)
+Pretty little spinning bots with furry tails. These have a magnetic base that goes under your clothes, and the bot sits on the outside and can spin. They're a close commercial analogue to most of the hobbyist companion bots I've seen.
 
-#### [Tombot](https://www.kickstarter.com/projects/tombot/tombot-affordable-robotic-companion-animals-for-se) (realistic dog pet)
+#### [Paro](https://www.verywellhealth.com/paro-the-therapeutic-robot-seal-1123855)
+A therapeutic seal robot. The article is really interesting! Paro commanded a lot more positive engagement with seniors than a stuffed lion... which I guess is not surprising.
 
-#### Furby
+#### [Tombot](https://www.kickstarter.com/projects/tombot/tombot-affordable-robotic-companion-animals-for-se)
+A realistic puppy pet.
+
+#### [Furby](https://furby.hasbro.com)
 Often hacked and repurposed, the quintessential commercial pet/companion bot, with its own fake language!
 
 ## [[Experimental/Art bots]]
-Bots by people I don't really know, with directed goals for their interactions, designed to make a point or inquire into social phenomena.
+Bots by people I don't really know, with directed goals for their interactions, designed to make a point or inquire into social phenomena, like Needybot and BlabDroid.
 
-#### [Needybot](http://www.needybot.io/)
-What if a robot needed your help? Turns out, people like helping it.
-
-#### [BlabDroid](https://areben.com/project/blabdroid/)
-People really like to open up and let their guard down around an AI in a cute shell. But where does that info go?
+## [[Fictional companion bots]]
+Some interesting examples!
 
 ## [[Interesting research]]
 Research such as:
