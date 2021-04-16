@@ -50,7 +50,7 @@ A realistic puppy pet.
 #### [Furby](https://furby.hasbro.com)
 Often hacked and repurposed, the quintessential commercial pet/companion bot, with its own fake language!
 
-## [[Experimental/Art bots]]
+## [Experimental/Art bots](https://github.com/alexglow/companion-bots/wiki/Experimental-&-art-bots)
 Bots by people I don't really know, with directed goals for their interactions, designed to make a point or inquire into social phenomena, like Needybot and BlabDroid.
 
 ## [[Fictional companion bots]]
