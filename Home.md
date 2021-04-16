@@ -1,8 +1,8 @@
 ## Companion Bots
-Robots that I'd class as "companion bots" – designed with a personality, intended to connect emotionally with their owner and maybe assist them.  
-Check out the Virtual Maker Faire [talk](https://www.youtube.com/watch?v=E38KNz2tBS8) from May 2020, featuring Alex, Odd Jayy, and Angela Sheehan!
+Robots that I'd class as "companion bots" – designed with a personality, intended to connect emotionally with their owner and maybe assist them. I'm working on options for a more robust wiki, but for now, here's a starting database!  
+Check out the Virtual Maker Faire [talk](https://www.youtube.com/watch?v=E38KNz2tBS8) from May 2020, featuring Alex Glow, Odd Jayy, and Angela Sheehan!
 
-### Alex Glow's bots (that is, mine)
+### My bots (Alex Glow)
 
 #### [Archimedes](https://www.hackster.io/glowascii/archimedes-the-ai-robot-owl-325ff5) (May 2018)
 Archimedes was my first companion bot / familiar. I built him for Maker Faire 2018, because we had a Google AIY Vision kit and I wanted to do something cool with it.  
@@ -59,3 +59,11 @@ People really like to open up and let their guard down around an AI in a cute sh
 
 #### [Robot Social Engineering](https://www.straithe.com/publications/) (Straithe / Brittany Postnikoff)
 Exploiting the kinds of disinhibition that are also demonstrated with Archimedes and BlabDroid.
+
+### Challenges and solutions
+
+#### Mounting
+
+**GoPro system:** Since Archie 2, Alex has been using the GoPro attachment system to mount her bots to things, including these parts:
+* [Shoulder mounting plate](https://www.tinkercad.com/things/anaXMQmkesJ-companion-bot-shoulder-gopro-mount): A base plate for attaching a companion robot to your shoulder! I sewed elastic straps to an athletic shoulder brace, and these straps sit in the deep grooves on the base and hold it securely in place. It's very comfortable.
+* [Servo bracket](https://www.tinkercad.com/things/lKn07sBJ4tU-archie2-gopro-servo-bracket): For a standard size servo, such as the Tower Pro MG996R. I used this as the base for Archie 2; you may even be able to get away without one of the GoPro screws, which I'll be adapting soon, but it might help for rock-solid stability.
