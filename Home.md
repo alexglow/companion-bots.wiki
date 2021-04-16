@@ -37,7 +37,7 @@ Angela is building a beautiful 'bot that drapes around the shoulders like a fur 
 * Hand-sculpted features
 
 ## [[Commercial bots]]
-Companion-like bots designed for commercial release. Obviously, these probably don't have much in terms of open-source content, but may still be useful as inspiration.
+Companion-like bots designed for commercial release. Obviously, these probably don't have much in terms of open-source content, but may still be useful as design inspiration. (Intended to focus on those that are designed as emotionally bonded companions, or that attach to the body; this is to avoid an overly broad list that includes lots of toys or stuff like BigDog.)
 
 ## [Experimental/Art bots](https://github.com/alexglow/companion-bots/wiki/Experimental-&-art-bots)
 Bots designed to make a point or inquire into social phenomena, which shapes their design, like Needybot and BlabDroid.
