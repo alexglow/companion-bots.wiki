@@ -48,10 +48,10 @@ Angela is building a beautiful 'bot that drapes around the shoulders like a fur 
 ## More DIY bots
 More bots that are relevant to this community! I'm prioritizing linking to ones that have open-source materials / tutorials.
 
-#### [Zelda Guardian Robot Terrako Companion](https://learn.adafruit.com/terrako/overview)
+#### [Zelda Guardian Robot Terrako Companion](https://learn.adafruit.com/terrako/overview) (Ruiz Brothers)
 This pretty, video-game-inspired bot uses a magnetic plate to mount to your shoulder. It has three dangly, segmented legs, and swivels on a servo.
 
-#### [Chameo](https://www.hackster.io/aelinmayer/chameo-conversational-ai-6f1f52)
+#### [Chameo](https://www.hackster.io/aelinmayer/chameo-conversational-ai-6f1f52) (Aelin Mayer, Abhik Chowdhury)
 A "conversational AI" styled as a chameleon. Designed to sit on your shoulder and perform sentiment analysis to "learn how you come across in your conversations." Interesting use of structural foam!
 
 ## [[Commercial bots]]
