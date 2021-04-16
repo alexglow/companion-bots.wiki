@@ -5,16 +5,19 @@ Check out the Virtual Maker Faire [talk](https://www.youtube.com/watch?v=E38KNz2
 ## My bots (Alex Glow)
 
 #### [Archimedes](https://www.hackster.io/glowascii/archimedes-the-ai-robot-owl-325ff5) (May 2018)
-Archimedes was my first companion bot / familiar. I built him for Maker Faire 2018, because we had a Google AIY Vision kit and I wanted to do something cool with it.  
-I used this project as a conversation starter around AI and privacy. He was capable of "detecting emotions", using some demo code from Google – without sending anything to the cloud. Useful reference points for:
-* Approach to privacy: many people at DefCon love to perform for a camera in a cute owl robot!
+I built Archie for Maker Faire 2018. The famous wizard Merlin had an owl familiar, and my nickname is Merlin, so... :)  
+I used this project as a conversation starter around AI and privacy. He was capable of detecting "emotions", using some demo code from Google – without sending anything to the cloud.  
+Useful reference points for:
+* Privacy culture: plenty of people at DefCon love to perform for a camera that's embedded in a cute owl robot!
 * Tech: Raspberry Pi Zero + Arduino MKR1000 (based on the Google AIY Vision Kit)
 
 #### [Archimedes 2](https://www.hackster.io/glowascii/archimedes-2-robot-owl-familiar-2348ef) (April 2019)
-Archie 2 has a built-in Matrix Voice module. He was intended to be voice-controlled, providing an audio counterpart to the original Archimedes and promoting privacy-centric systems like [Mycroft](https://mycroft.ai).  
-See the Upgrades section! I perfected the harness and attachment system, using a modified shoulder brace. Useful reference points for:
+Archie 2 has a built-in Matrix Voice module. He was intended to be voice-controlled, providing an audio counterpart to the original Archimedes and promoting privacy-centric systems like [Mycroft](https://mycroft.ai). I didn't quite get this working yet.  
+See the Upgrades section! I perfected the harness and attachment system, using a modified shoulder brace and custom GoPro-compatible parts.  
+Useful reference points for:
 * Zip-ties for bouncy wings (giving more motion without extra motors)
 * GoPro shoulder-mount attachment system
+* Concealing LEDs behind moonstones (for eyes)
 * Tech: Raspberry Pi, MATRIX Voice
 
 #### [F3NR1R](https://www.hackster.io/glowascii/f3nr1r-fennec-companion-ai-d71dca) (May 2020)
@@ -30,8 +33,8 @@ Useful reference points for:
 
 #### [ASI series](https://www.hackster.io/Odd_Jayy) (Odd Jayy)
 Jayy has made a ton of 'bots at this point, and his Asi series of wearable spider robots are an excellent frame of reference for:
-* Various attachment systems
-* Iteration on the same body design (Jayy is the master of iteration, building many versions of his bots!)
+* Backpack mounting and other attachment systems
+* Iteration on the same body shape (Jayy is the master of iteration, building many versions of his bots!)
 * Practicalities of building multi-legged shoulder bots
 * Tech: Adafruit Trinket and more
 
@@ -39,6 +42,11 @@ Jayy has made a ton of 'bots at this point, and his Asi series of wearable spide
 Angela is building a beautiful 'bot that drapes around the shoulders like a fur stole, with a fantastical dragon design. Check out her approach to:  
 * Touch controls
 * Hand-sculpted features
+* Wearing a robot like a wrap: the bot's body weight is counterbalanced by the battery pack at the other end!
+* Tech: Adafruit Feather M0
+
+## [[More DIY bots]]
+I may not be in direct communication with these folks, but their bots are relevant to this community.
 
 ## [[Commercial bots]]
 Companion-like bots designed for commercial release. Obviously, these probably don't have much in terms of open-source content, but may still be useful as design inspiration. (Intended to focus on those that are designed as emotionally bonded companions, or that attach to the body; this is to avoid an overly broad list that includes lots of toys or stuff like BigDog.)
